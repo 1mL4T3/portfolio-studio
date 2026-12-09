@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseFlow AI — Demo SaaS Landing Page</title>
+  <style>
+    :root { --bg:#090d16; --panel:#121a2b; --border:#23304c; --text:#f8fafc; --muted:#94a3b8; --accent:#22d3ee; --accent2:#a78bfa; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+    header { padding:20px 0; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; }
+    .back { color:var(--accent); text-decoration:none; font-size:0.9rem; font-weight:600; }
+    .hero { text-align:center; padding:72px 0 48px; }
+    .hero h1 { font-size:clamp(2rem,4.5vw,3.2rem); line-height:1.15; margin-bottom:16px; }
+    .hero p { color:var(--muted); max-width:600px; margin:0 auto 28px; }
+    .btn { background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#090d16; border:none; padding:12px 24px; border-radius:10px; font-weight:700; cursor:pointer; text-decoration:none; display:inline-block; }
+    .roi { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:28px; margin:24px 0 56px; display:grid; grid-template-columns:1fr 1fr; gap:24px; align-items:center; }
+    .roi label { display:block; font-size:0.9rem; color:var(--muted); margin-bottom:8px; }
+    .roi input[type="range"] { width:100%; accent-color:var(--accent); margin-bottom:18px; }
+    .roi-result { background:#0b1220; border:1px solid var(--border); border-radius:12px; padding:24px; text-align:center; }
+    .roi-result .big { font-size:2.4rem; font-weight:800; color:var(--accent); }
+    .pricing-head { text-align:center; margin-bottom:28px; }
+    .toggle { display:inline-flex; align-items:center; gap:10px; background:var(--panel); border:1px solid var(--border); padding:6px 14px; border-radius:999px; margin-top:12px; cursor:pointer; user-select:none; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; padding-bottom:72px; }
+    .plan { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:26px; display:flex; flex-direction:column; gap:12px; }
+    .plan.featured { border-color:var(--accent); box-shadow:0 0 0 1px rgba(34,211,238,0.25); }
+    .plan .amt { font-size:2.2rem; font-weight:800; }
+    .plan ul { list-style:none; color:var(--muted); font-size:0.92rem; display:flex; flex-direction:column; gap:8px; margin:8px 0 16px; }
+    .plan ul li::before { content:"✓ "; color:var(--accent); }
+    @media (max-width:720px) { .roi { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <strong>PulseFlow AI</strong>
+      <a class="back" href="../../index.html">← Back to Portfolio</a>
+    </header>
+
+    <section class="hero">
+      <h1>Turn Support Tickets into Automated Answers in 5 Minutes</h1>
+      <p>Connect your help docs and let PulseFlow resolve 65% of repetitive customer questions automatically—no engineering required.</p>
+      <a href="#pricing" class="btn">Start Free 14-Day Trial</a>
+    </section>
+
+    <section class="roi">
+      <div>
+        <h2 style="margin-bottom:14px;">Interactive Savings Calculator</h2>
+        <label>Monthly support tickets: <strong id="tVal">1,200</strong></label>
+        <input id="tickets" type="range" min="200" max="10000" step="100" value="1200" />
+        <label>Cost per ticket ($): <strong id="cVal">$4</strong></label>
+        <input id="cost" type="range" min="1" max="15" step="1" value="4" />
+      </div>
+      <div class="roi-result">
+        <div style="color:var(--muted);font-size:0.9rem;">Estimated Monthly Savings (at 65% automation)</div>
+        <div class="big" id="savings">$3,120/mo</div>
+        <div style="color:var(--muted);font-size:0.85rem;margin-top:6px;">~<span id="hours">130</span> support hours saved / month</div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="pricing-head">
+        <h2>Simple, Transparent Pricing</h2>
+        <div class="toggle" id="billingToggle">
+          <span id="lblMo" style="color:var(--accent);font-weight:700;">Monthly</span>
+          <span>⇄</span>
+          <span id="lblYr" style="color:var(--muted);">Yearly (Save 20%)</span>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="plan">
+          <h3>Starter</h3>
+          <div class="amt" data-mo="29" data-yr="23">$29<span style="font-size:0.9rem;color:var(--muted)">/mo</span></div>
+          <ul><li>Up to 1,000 AI replies/mo</li><li>1 website widget</li><li>Email support</li></ul>
+          <button class="btn" onclick="alert('Demo checkout triggered!')">Choose Starter</button>
+        </div>
+        <div class="plan featured">
+          <h3>Growth</h3>
+          <div class="amt" data-mo="79" data-yr="63">$79<span style="font-size:0.9rem;color:var(--muted)">/mo</span></div>
+          <ul><li>Up to 10,000 AI replies/mo</li><li>Unlimited docs &amp; webhooks</li><li>Priority Slack support</li></ul>
+          <button class="btn" onclick="alert('Demo checkout triggered!')">Choose Growth</button>
+        </div>
+        <div class="plan">
+          <h3>Scale</h3>
+          <div class="amt" data-mo="199" data-yr="159">$199<span style="font-size:0.9rem;color:var(--muted)">/mo</span></div>
+          <ul><li>Unlimited AI replies</li><li>Custom SSO &amp; SLA</li><li>Dedicated onboarding</li></ul>
+          <button class="btn" onclick="alert('Demo checkout triggered!')">Choose Scale</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const tickets = document.getElementById('tickets');
+    const cost = document.getElementById('cost');
+    function updateROI() {
+      const t = Number(tickets.value);
+      const c = Number(cost.value);
+      document.getElementById('tVal').textContent = t.toLocaleString();
+      document.getElementById('cVal').textContent = '$' + c;
+      const saved = Math.round(t * c * 0.65);
+      const hrs = Math.round((t * 0.65 * 10) / 60);
+      document.getElementById('savings').textContent = '$' + saved.toLocaleString() + '/mo';
+      document.getElementById('hours').textContent = hrs.toLocaleString();
+    }
+    tickets.addEventListener('input', updateROI);
+    cost.addEventListener('input', updateROI);
+    updateROI();
+
+    let yearly = false;
+    document.getElementById('billingToggle').addEventListener('click', () => {
+      yearly = !yearly;
+      document.getElementById('lblMo').style.color = yearly ? 'var(--muted)' : 'var(--accent)';
+      document.getElementById('lblYr').style.color = yearly ? 'var(--accent)' : 'var(--muted)';
+      document.querySelectorAll('.amt').forEach(el => {
+        const val = yearly ? el.dataset.yr : el.dataset.mo;
+        el.innerHTML = '$' + val + '<span style="font-size:0.9rem;color:var(--muted)">/mo</span>';
+      });
+    });
+  </script>
+</body>
+</html>

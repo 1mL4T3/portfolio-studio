@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PageLens — Quick SEO & Link Auditor",
+  "version": "1.0.0",
+  "description": "Audit any webpage's title, meta description, headings, images without alt, links, and emails—export to CSV in 1 click.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PageLens Auditor"
+  }
+}

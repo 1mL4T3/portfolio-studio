@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PageLens Chrome Extension — Demo &amp; Install Guide</title>
+  <style>
+    body { font-family:system-ui,sans-serif; background:#0b0f19; color:#f3f4f6; line-height:1.6; padding:32px 20px; }
+    .wrap { max-width:760px; margin:0 auto; }
+    a { color:#38bdf8; text-decoration:none; font-weight:600; }
+    .card { background:#161f33; border:1px solid #26324d; border-radius:16px; padding:26px; margin-top:20px; }
+    h1 { margin:16px 0 8px; }
+    p, li { color:#cbd5e1; }
+    ol { padding-left:20px; margin-top:10px; display:flex; flex-direction:column; gap:8px; }
+    code { background:#0b0f19; padding:2px 6px; border-radius:6px; color:#38bdf8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a href="../../index.html">← Back to Portfolio</a>
+    <h1>PageLens — Manifest V3 Chrome Extension</h1>
+    <p>A lightweight browser extension built for SEO freelancers, marketers, and agencies to inspect any webpage and export audit data to CSV in one click.</p>
+
+    <div class="card">
+      <h2>What It Audits</h2>
+      <ol>
+        <li>Page <code>&lt;title&gt;</code> and <code>meta[name="description"]</code> checks</li>
+        <li>Count of <code>&lt;h1&gt;</code> tags and total links on the page</li>
+        <li>Detects images missing <code>alt</code> attributes</li>
+        <li>Extracts visible contact emails and exports a clean <code>pagelens-audit.csv</code></li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>How to Load Unpacked in Chrome (30 Seconds)</h2>
+      <ol>
+        <li>Open <code>chrome://extensions</code> in Chrome.</li>
+        <li>Toggle <strong>Developer mode</strong> ON (top right).</li>
+        <li>Click <strong>Load unpacked</strong> and select the <code>demos/chrome-extension</code> folder.</li>
+        <li>Pin <strong>PageLens</strong> and click it on any website.</li>
+      </ol>
+    </div>
+  </div>
+</body>
+</html>

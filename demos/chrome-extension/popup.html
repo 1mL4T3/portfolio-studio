@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PageLens</title>
+  <style>
+    body { width:340px; font-family:system-ui,sans-serif; background:#0f172a; color:#f8fafc; padding:14px; margin:0; }
+    h1 { font-size:1rem; margin:0 0 10px; color:#38bdf8; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:10px; }
+    .box { background:#1e293b; border-radius:8px; padding:10px; }
+    .box span { display:block; font-size:0.72rem; color:#94a3b8; }
+    .box strong { font-size:1.15rem; }
+    .meta { background:#1e293b; border-radius:8px; padding:10px; font-size:0.8rem; margin-bottom:10px; word-break:break-word; }
+    button { width:100%; background:#38bdf8; color:#0f172a; border:none; padding:9px; border-radius:8px; font-weight:700; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <h1>PageLens — SEO &amp; Link Audit</h1>
+  <div id="status" style="font-size:0.8rem;color:#94a3b8;margin-bottom:8px;">Scanning active tab...</div>
+  <div class="grid">
+    <div class="box"><span>H1 Tags</span><strong id="h1Count">-</strong></div>
+    <div class="box"><span>Total Links</span><strong id="linkCount">-</strong></div>
+    <div class="box"><span>Images Missing Alt</span><strong id="imgMissing">-</strong></div>
+    <div class="box"><span>Emails Found</span><strong id="emailCount">-</strong></div>
+  </div>
+  <div class="meta">
+    <strong>Title:</strong> <span id="pageTitle">-</span><br /><br />
+    <strong>Meta Desc:</strong> <span id="metaDesc">-</span>
+  </div>
+  <button id="exportBtn" disabled>Export Audit to CSV</button>
+  <script src="popup.js"></script>
+</body>
+</html>
