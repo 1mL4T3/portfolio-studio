@@ -365,3 +365,18 @@ body {
 .cert-meta strong {
   color: var(--text);
 }
+
+
+.sample-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.cert-meta code {
+  color: var(--accent);
+  font-size: 0.8rem;
+}
