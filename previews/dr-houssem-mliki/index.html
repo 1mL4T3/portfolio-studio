@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cabinet Dentaire Dr. Houssem Mliki — Les Berges du Lac 1, Tunis</title>
+  <meta name="description" content="Cabinet Dentaire Dr. Houssem Mliki aux Berges du Lac 1, Tunis. Soins dentaires modernes, esthétique du sourire, implantologie et prise de rendez-vous rapide WhatsApp." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+  <!-- Demo Ribbon -->
+  <div class="bg-teal-900 text-teal-50 text-xs text-center py-2 px-4">
+    Aperçu de démonstration préparé pour <strong>Cabinet Dr. Houssem Mliki</strong> · Prêt à mettre en ligne en 48h
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-bold text-slate-900 text-lg">
+        <span class="w-8 h-8 rounded-lg bg-teal-600 text-white grid place-items-center text-sm font-extrabold">HM</span>
+        <span>Dr. Houssem <span class="text-teal-600">Mliki</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#soins" class="hover:text-teal-600">Soins &amp; Spécialités</a>
+        <a href="#rdv" class="hover:text-teal-600">Prendre RDV</a>
+        <a href="#acces" class="hover:text-teal-600">Accès &amp; Horaires</a>
+      </nav>
+      <a href="https://wa.me/21692687723?text=Bonjour%20Cabinet%20Dr.%20Houssem%20Mliki%2C%20je%20souhaite%20prendre%20un%20rendez-vous." target="_blank" rel="noopener" class="bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+        RDV WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-gradient-to-br from-white via-teal-50/40 to-slate-100 py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-semibold mb-5">
+          📍 Les Berges du Lac 1 · Tunis
+        </span>
+        <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight mb-5">
+          Votre sourire entre des mains <span class="text-teal-600">expertes et attentives</span>.
+        </h1>
+        <p class="text-slate-600 text-base md:text-lg mb-8 leading-relaxed">
+          Le Cabinet Dentaire <strong>Dr. Houssem Mliki</strong> vous accueille aux Berges du Lac 1 pour des soins conservateurs, esthétiques et chirurgicaux dans un cadre moderne et rassurant.
+        </p>
+        <div class="flex flex-wrap gap-3">
+          <a href="#rdv" class="bg-teal-600 hover:bg-teal-700 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">
+            Réserver un créneau →
+          </a>
+          <a href="tel:+21692687723" class="bg-white hover:bg-slate-50 border border-slate-300 text-slate-800 font-semibold px-6 py-3.5 rounded-xl transition">
+            📞 92 687 723
+          </a>
+        </div>
+        <div class="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-slate-200 text-center md:text-left">
+          <div><div class="text-xl font-extrabold text-teal-700">100%</div><div class="text-xs text-slate-500">Stérilisation stricte</div></div>
+          <div><div class="text-xl font-extrabold text-teal-700">Lac 1</div><div class="text-xs text-slate-500">Accès facile &amp; parking</div></div>
+          <div><div class="text-xl font-extrabold text-teal-700">24h</div><div class="text-xs text-slate-500">Urgences prises en charge</div></div>
+        </div>
+      </div>
+
+      <!-- Interactive Quick Booking Card -->
+      <div id="rdv" class="bg-white rounded-2xl shadow-xl border border-slate-200 p-6 md:p-8">
+        <h2 class="text-xl font-bold text-slate-900 mb-1">Demande de Rendez-vous Rapide</h2>
+        <p class="text-sm text-slate-500 mb-6">Choisissez votre besoin — confirmation directe via WhatsApp.</p>
+        <form id="bookingForm" class="space-y-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Nom &amp; Prénom</label>
+            <input id="patientName" type="text" required placeholder="Ex: Amine Ben Ali" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Type de soin</label>
+            <select id="careType" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm bg-white">
+              <option>Consultation &amp; Détartrage</option>
+              <option>Blanchiment &amp; Esthétique du sourire</option>
+              <option>Implantologie / Prothèse</option>
+              <option>Urgence dentaire (Douleur)</option>
+              <option>Autre soin dentaire</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 uppercase mb-1">Créneau préféré</label>
+            <select id="timeSlot" class="w-full px-4 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-teal-500 text-sm bg-white">
+              <option>Matin (09h00 – 12h30)</option>
+              <option>Après-midi (14h00 – 18h00)</option>
+              <option>Samedi matin</option>
+              <option>Dès que possible (Urgence)</option>
+            </select>
+          </div>
+          <button type="submit" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-3.5 rounded-xl transition flex items-center justify-center gap-2">
+            Envoyer sur WhatsApp →
+          </button>
+          <p class="text-[11px] text-center text-slate-400">Réponse rapide du secrétariat au +216 92 687 723 / +216 27 312 131</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="soins" class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-3">Nos Soins &amp; Spécialités</h2>
+        <p class="text-slate-600 text-sm md:text-base">Une prise en charge complète et indolore adaptée aux adultes et aux enfants.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 hover:border-teal-400 transition">
+          <div class="text-2xl mb-3">✨</div>
+          <h3 class="font-bold text-slate-900 mb-2">Esthétique &amp; Blanchiment</h3>
+          <p class="text-sm text-slate-600">Facettes céramiques, blanchiment professionnel et harmonisation naturelle du sourire.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 hover:border-teal-400 transition">
+          <div class="text-2xl mb-3">🦷</div>
+          <h3 class="font-bold text-slate-900 mb-2">Soins Conservateurs</h3>
+          <p class="text-sm text-slate-600">Détartrage ultrasonique, traitement des caries et endodontie de précision.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 hover:border-teal-400 transition">
+          <div class="text-2xl mb-3">🔬</div>
+          <h3 class="font-bold text-slate-900 mb-2">Implantologie &amp; Prothèses</h3>
+          <p class="text-sm text-slate-600">Couronnes zircone, bridges et solutions implantaires durables et biocompatibles.</p>
+        </div>
+        <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 hover:border-teal-400 transition">
+          <div class="text-2xl mb-3">⚡</div>
+          <h3 class="font-bold text-slate-900 mb-2">Urgences Dentaires</h3>
+          <p class="text-sm text-slate-600">Prise en charge prioritaire des douleurs aiguës, abcès ou dents cassées.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Contact -->
+  <section id="acces" class="py-16 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl font-extrabold mb-4">Accès au Cabinet — Les Berges du Lac 1</h2>
+        <p class="text-slate-300 text-sm mb-6">
+          <strong>Adresse :</strong> Immeuble Ben Cheikh (1er étage, Cabinet n°2), Rue du Lac Turkana, au-dessus de la Pharmacie du Lac, Les Berges du Lac 1, Tunis.
+        </p>
+        <div class="space-y-2 text-sm text-slate-300">
+          <p>📞 <strong>Téléphone 1 :</strong> <a href="tel:+21692687723" class="text-teal-400 hover:underline">+216 92 687 723</a></p>
+          <p>📞 <strong>Téléphone 2 :</strong> <a href="tel:+21627312131" class="text-teal-400 hover:underline">+216 27 312 131</a></p>
+          <p>🕒 <strong>Horaires :</strong> Lun – Ven : 09h00 – 18h00 · Sam : 09h00 – 13h30</p>
+        </div>
+      </div>
+      <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700">
+        <p class="text-xs uppercase tracking-wider text-teal-400 font-bold mb-2">Pourquoi ce site convertit plus de patients</p>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>✓ Optimisé 100% mobile (85% des patients cherchent sur téléphone)</li>
+          <li>✓ Bouton de réservation WhatsApp pré-rempli en 1 clic</li>
+          <li>✓ Référencement local Google (Dentiste Berges du Lac 1)</li>
+          <li>✓ Hébergement rapide sans abonnement mensuel lourd</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/21692687723?text=Bonjour%20Cabinet%20Dr.%20Houssem%20Mliki%2C%20je%20souhaite%20prendre%20un%20rendez-vous." target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-40 bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-4 py-3 rounded-full shadow-lg flex items-center gap-2 text-sm">
+    <span>💬</span> WhatsApp RDV
+  </a>
+
+  <script>
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('patientName').value.trim();
+      const care = document.getElementById('careType').value;
+      const slot = document.getElementById('timeSlot').value;
+      const msg = `Bonjour Cabinet Dr. Houssem Mliki,\nJe m'appelle ${name}.\nJe souhaite prendre RDV pour : ${care}.\nCréneau souhaité : ${slot}.`;
+      window.open('https://wa.me/21692687723?text=' + encodeURIComponent(msg), '_blank');
+    });
+  </script>
+</body>
+</html>

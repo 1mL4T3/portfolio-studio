@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oasis Immobilier Hammamet — Villas, Appartements &amp; Investissement</title>
+  <meta name="description" content="Oasis Immobilier à Hammamet, Hammamet Nord, Hammamet Sud et Yasmine Hammamet. Vente et location de villas avec piscine, appartements haut standing et terrains." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; }
+  </style>
+</head>
+<body class="bg-stone-50 text-slate-900 antialiased">
+  <!-- Demo Ribbon -->
+  <div class="bg-slate-900 text-amber-200 text-xs text-center py-2 px-4">
+    Aperçu moderne préparé pour <strong>Oasis Immobilier (Hammamet)</strong> · Compatible mobile, WhatsApp &amp; Reels Instagram
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-stone-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="#" class="font-extrabold text-lg tracking-tight text-slate-900">OASIS <span class="text-amber-600">IMMOBILIER</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#biens" class="hover:text-amber-600">Biens Sélectionnés</a>
+        <a href="#zones" class="hover:text-amber-600">Zones Hammamet</a>
+        <a href="#estimer" class="hover:text-amber-600">Estimer / Visiter</a>
+      </nav>
+      <a href="https://wa.me/21627350205?text=Bonjour%20Oasis%20Immobilier%2C%20je%20souhaite%20des%20informations%20sur%20vos%20biens%20%C3%A0%20Hammamet." target="_blank" rel="noopener" class="bg-slate-900 hover:bg-amber-600 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+        WhatsApp Direct
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-amber-300 text-xs font-semibold mb-5">
+        🏡 Hammamet Nord · Hammamet Sud · Yasmine Hammamet
+      </span>
+      <h1 class="text-3xl md:text-5xl font-extrabold max-w-3xl mx-auto leading-tight mb-5">
+        Trouvez votre villa ou appartement d'exception à <span class="text-amber-400">Hammamet</span>.
+      </h1>
+      <p class="text-slate-300 max-w-2xl mx-auto text-base md:text-lg mb-8">
+        Accompagnement personnalisé pour l'achat, la vente et la location annuelle ou estivale. Visites organisées rapidement sur place ou en vidéo pour nos clients à l'étranger.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="#biens" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold px-6 py-3.5 rounded-xl transition">Explorer les Biens</a>
+        <a href="#estimer" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-6 py-3.5 rounded-xl transition">Planifier une Visite WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Filterable Listings -->
+  <section id="biens" class="py-16">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">Biens à la Une</h2>
+          <p class="text-sm text-slate-500">Filtrez par type de transaction et réservez une visite en 1 clic.</p>
+        </div>
+        <div class="flex gap-2">
+          <button onclick="filterCards('all', this)" class="filter-btn bg-slate-900 text-white text-xs font-bold px-4 py-2 rounded-lg">Tous</button>
+          <button onclick="filterCards('vente', this)" class="filter-btn bg-white border border-stone-300 text-slate-700 text-xs font-bold px-4 py-2 rounded-lg">Vente</button>
+          <button onclick="filterCards('location', this)" class="filter-btn bg-white border border-stone-300 text-slate-700 text-xs font-bold px-4 py-2 rounded-lg">Location</button>
+        </div>
+      </div>
+
+      <div id="cardsGrid" class="grid md:grid-cols-3 gap-6">
+        <article data-type="vente" class="listing-card bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm flex flex-col">
+          <div class="h-44 bg-gradient-to-br from-sky-800 to-slate-900 p-5 flex flex-col justify-between text-white">
+            <span class="self-start bg-amber-500 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded">VENTE · VILLA</span>
+            <div class="text-xl font-black">890 000 DT</div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-lg mb-1">Villa Moderne avec Piscine</h3>
+            <p class="text-xs text-slate-500 mb-3">📍 Hammamet Nord · 4 Chambres · 380 m²</p>
+            <p class="text-sm text-slate-600 mb-5">Architecture contemporaine, piscine chauffée, jardin arboré à 5 minutes de la plage.</p>
+            <a href="https://wa.me/21627350205?text=Bonjour%20Oasis%20Immobilier%2C%20je%20souhaite%20visiter%20la%20Villa%20Moderne%20%C3%A0%20Hammamet%20Nord." target="_blank" rel="noopener" class="mt-auto text-center bg-slate-900 hover:bg-amber-600 text-white text-sm font-semibold py-2.5 rounded-lg transition">Demander une visite →</a>
+          </div>
+        </article>
+
+        <article data-type="location" class="listing-card bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm flex flex-col">
+          <div class="h-44 bg-gradient-to-br from-teal-800 to-slate-900 p-5 flex flex-col justify-between text-white">
+            <span class="self-start bg-emerald-400 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded">LOCATION · S+2</span>
+            <div class="text-xl font-black">1 800 DT / mois</div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-lg mb-1">Appartement Haut Standing Vue Mer</h3>
+            <p class="text-xs text-slate-500 mb-3">📍 Yasmine Hammamet · Résidence gardée</p>
+            <p class="text-sm text-slate-600 mb-5">Meublé avec goût, terrasse panoramique, parking sous-sol et piscine collective.</p>
+            <a href="https://wa.me/21627350205?text=Bonjour%20Oasis%20Immobilier%2C%20je%20souhaite%20des%20infos%20sur%20le%20S%2B2%20%C3%A0%20Yasmine%20Hammamet." target="_blank" rel="noopener" class="mt-auto text-center bg-slate-900 hover:bg-amber-600 text-white text-sm font-semibold py-2.5 rounded-lg transition">Demander une visite →</a>
+          </div>
+        </article>
+
+        <article data-type="vente" class="listing-card bg-white rounded-2xl border border-stone-200 overflow-hidden shadow-sm flex flex-col">
+          <div class="h-44 bg-gradient-to-br from-amber-700 to-slate-900 p-5 flex flex-col justify-between text-white">
+            <span class="self-start bg-amber-500 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded">VENTE · INVESTISSEMENT</span>
+            <div class="text-xl font-black">420 000 DT</div>
+          </div>
+          <div class="p-6 flex-1 flex flex-col">
+            <h3 class="font-bold text-lg mb-1">Duplex Neuf Proche Plage</h3>
+            <p class="text-xs text-slate-500 mb-3">📍 Hammamet Sud · 3 Chambres · Titre Foncier</p>
+            <p class="text-sm text-slate-600 mb-5">Idéal résidence secondaire ou rendement locatif saisonnier élevé.</p>
+            <a href="https://wa.me/21627350205?text=Bonjour%20Oasis%20Immobilier%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20le%20Duplex%20%C3%A0%20Hammamet%20Sud." target="_blank" rel="noopener" class="mt-auto text-center bg-slate-900 hover:bg-amber-600 text-white text-sm font-semibold py-2.5 rounded-lg transition">Demander une visite →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request Form -->
+  <section id="estimer" class="py-16 bg-white border-t border-stone-200">
+    <div class="max-w-xl mx-auto px-4 text-center">
+      <h2 class="text-2xl font-extrabold mb-2">Vous cherchez ou vendez un bien à Hammamet ?</h2>
+      <p class="text-sm text-slate-500 mb-6">Décrivez votre besoin en 10 secondes — un conseiller vous répond directement sur WhatsApp.</p>
+      <form id="immoForm" class="space-y-3 text-left bg-stone-50 p-6 rounded-2xl border border-stone-200">
+        <input id="clientName" type="text" required placeholder="Votre nom" class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm bg-white" />
+        <select id="clientNeed" class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm bg-white">
+          <option>Acheter une villa / un appartement</option>
+          <option>Louer à l'année ou pour les vacances</option>
+          <option>Vendre ou faire estimer mon bien</option>
+        </select>
+        <input id="clientBudget" type="text" placeholder="Budget ou zone souhaitée (ex: 500k DT, Hammamet Nord)" class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm bg-white" />
+        <button type="submit" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold py-3 rounded-xl transition">Envoyer sur WhatsApp (+216 27 350 205) →</button>
+      </form>
+    </div>
+  </section>
+
+  <a href="https://wa.me/21627350205" target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-40 bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-4 py-3 rounded-full shadow-lg text-sm">
+    💬 WhatsApp Agence
+  </a>
+
+  <script>
+    function filterCards(type, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.className = 'filter-btn bg-white border border-stone-300 text-slate-700 text-xs font-bold px-4 py-2 rounded-lg';
+      });
+      btn.className = 'filter-btn bg-slate-900 text-white text-xs font-bold px-4 py-2 rounded-lg';
+      document.querySelectorAll('.listing-card').forEach(card => {
+        card.style.display = (type === 'all' || card.dataset.type === type) ? 'flex' : 'none';
+      });
+    }
+
+    document.getElementById('immoForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const need = document.getElementById('clientNeed').value;
+      const budget = document.getElementById('clientBudget').value.trim() || 'Non précisé';
+      const msg = `Bonjour Oasis Immobilier,\nNom : ${name}\nProjet : ${need}\nZone/Budget : ${budget}`;
+      window.open('https://wa.me/21627350205?text=' + encodeURIComponent(msg), '_blank');
+    });
+  </script>
+</body>
+</html>
